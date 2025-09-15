@@ -1,0 +1,131 @@
+{
+    "date": "25-08-06",
+    "scarped": [
+        {
+            "title": "Clay confirms it closed $100M round at $3.1B valuation",
+            "url": "https://techcrunch.com/2025/08/05/clay-confirms-it-closed-100m-round-at-3-1b-valuation/",
+            "author": 133574636,
+            "summary": "The AI sales automation startup raised fresh funds, led by CapitalG, just months after its last round.\n"
+        },
+        {
+            "title": "For the first time, OpenAI models are available on AWS",
+            "url": "https://techcrunch.com/2025/08/05/for-the-first-time-openai-models-are-available-on-aws/",
+            "author": 133574633,
+            "summary": "This is a juicy competitive move for both companies after AWS faced an onslaught of criticism over its progress with AI.\n"
+        },
+        {
+            "title": "Linda Yaccarino joins health tech platform eMed as CEO after leaving X",
+            "url": "https://techcrunch.com/2025/08/05/linda-yaccarino-joins-health-tech-platform-emed-as-ceo-after-leaving-x/",
+            "author": 133574468,
+            "summary": "Though Yaccarino does not have experience in health tech, eMed said in a press release that they sought her out for her &#8220;undeniable ability to negotiate new partnerships.&#8221;\n"
+        },
+        {
+            "title": "Substack rival Ghost connects to the open social web with its latest public release",
+            "url": "https://techcrunch.com/2025/08/05/substack-rival-ghost-connects-to-the-open-social-web-with-its-latest-public-release/",
+            "author": 2414667,
+            "summary": "While the ActivityPub integration is a main selling point for Ghost 6, this major release includes a number of other changes and new additions.\n"
+        },
+        {
+            "title": "OpenAI launches two &#8216;open&#8217; AI reasoning models",
+            "url": "https://techcrunch.com/2025/08/05/openai-launches-two-open-ai-reasoning-models/",
+            "author": 133574656,
+            "summary": "For the first time in more than five years, OpenAI is launching a new open language model that appears to be state of the art.\n"
+        }
+    ],
+    "job": [
+        {
+            "title": "Terminal's CEO hosts a monthly dinner with CTOs. Here's what he's heard about AI's impact on tech jobs.",
+            "url": "https://www.businessinsider.com/terminal-ceo-dyla-serota-ctos-ai-job-impact-software-engineers-2025-7",
+            "author": "Henry Chandonnet",
+            "summary": "Dylan Serota hosts a monthly dinner with startup CTOs across the country. He said none of his guests believe AI will cut down their teams."
+        },
+        {
+            "title": "The tradeoff between human and AI context",
+            "url": "https://softwaredoug.com/blog/2025/07/30/layers-of-ai-coding",
+            "author": "Doug Turnbull",
+            "summary": "AI coding requires a tradeoff between human and AI context, and your job is now to decide where to best spend your limited attention vs to let the AI do work"
+        },
+        {
+            "title": "Constrained languages are easier to optimize",
+            "url": "https://jyn.dev/constrained-languages-are-easier-to-optimize/",
+            "author": "jyn",
+            "summary": "exposing raw pointers make the optimizer\u2019s job horribly hard. high level languages can constrain your program, making more optimizations sound."
+        },
+        {
+            "title": "I'm Switching to Python and Actually Liking It",
+            "url": "https://www.cesarsotovalero.net/blog/i-am-switching-to-python-and-actually-liking-it.html",
+            "author": "C\u00e9sar Soto Valero",
+            "summary": "I\u2019ve started writing more Python code lately (because of\u2026 AI, you know). In this post, I share the tools, libraries, configs, and other integrations I use for building production-grade Python applications following a frontend-backend architecture."
+        },
+        {
+            "title": "Rejoy Health (YC W21) Is Hiring",
+            "url": "https://www.ycombinator.com/companies/rejoy-health/jobs/DCsxNgv-software-engineer",
+            "author": "Hacker News",
+            "summary": "About Us\nRejoy Health provides an AI-powered medical search platform designed for clinicians, enabling them to ask complex medical questions and receive accurate, evidence-based answers with cited sources.\nJob Description\nAs a Software Engineer at Rejoy, you'\u2026"
+        }
+    ],
+    "internship": [
+        {
+            "title": "Widening Efforts To Address Labor Skills Gap",
+            "url": "https://www.forbes.com/sites/scottwhite/2025/07/11/widening-efforts-to-address-labor-skills-gap/",
+            "author": "Scott White, Contributor, \n Scott White, Contributor\n https://www.forbes.com/sites/scottwhite/",
+            "summary": "Two programs are being developed to address the skills gap in the labor market"
+        },
+        {
+            "title": "HYS Enterprise Internship \u2014 Python Developer, 29 July",
+            "url": "https://dou.ua/calendar/54379/",
+            "author": "Mariia Stepanchenko",
+            "summary": "Date: 29\u00a0July (Tuesday)Place: Online\n\nWe\u00a0are looking for an\u00a0enthusiastic and proactive Intern Python Developer to\u00a0join our dynamic team!\n\nThis is\u00a0a\u00a0fantastic opportunity to\u00a0start your career in\u00a0software development and gain hands-on experience working with mo\u2026"
+        },
+        {
+            "title": "HYS Enterprise Internship \u2014 Python Developer, 14 August",
+            "url": "https://dou.ua/calendar/54564/",
+            "author": "Mariia Stepanchenko",
+            "summary": "Date: 14\u00a0August (Thursday)Place: Online\n\nWe\u00a0are looking for an\u00a0enthusiastic and proactive Intern Python Developer to\u00a0join our dynamic team!\n\nThis is\u00a0a\u00a0fantastic opportunity to\u00a0start your career in\u00a0software development and gain hands-on experience working with\u2026"
+        },
+        {
+            "title": "Gaskin and Sherlock: A new model for fighting cyberattacks",
+            "url": "https://www.bostonherald.com/2025/07/29/gaskin-and-sherlock-a-new-model-for-fighting-cyberattacks/",
+            "author": "Ed Gaskin and Peter Sherlock",
+            "summary": "CyberTrust Massachusetts, a nonprofit coalition, links government, business, and higher education to simultaneously enhance local cyber defenses and develop the next generation of cyber professionals."
+        },
+        {
+            "title": "Toluwaleke Ogundipe: Profiling Crosswords\u2019 Rendering Pipeline",
+            "url": "https://blogs.gnome.org/anonymoux47/2025/07/14/profiling-crosswords-rendering-pipeline/",
+            "author": "Toluwaleke Ogundipe, Toluwaleke Ogundipe",
+            "summary": "For the sake of formality, if you\u2019re yet to read the [brief] introduction of my GSoC project, here you go.\n\n\n\nRendering Puzzles in GNOME Crosswords\n\n\n\nGNOME Crosswords currently renders puzzles in two layers. The first is a grid of what we call the layout ite\u2026"
+        }
+    ],
+    "events": [
+        {
+            "title": "Tinyio: A tiny (~200 line) event loop for Python",
+            "url": "https://github.com/patrick-kidger/tinyio",
+            "author": "patrick-kidger",
+            "summary": "Ever used asyncio and wished you hadn't? A tiny (~200 lines) event loop for Python. - patrick-kidger/tinyio"
+        },
+        {
+            "title": "Alligator Alcatraz detention center in Florida: How many pythons are in the Everglades?",
+            "url": "https://www.naplesnews.com/story/news/2025/07/10/alligator-alcatraz-florida-everglades-how-many-burmese-pythons/84531761007/",
+            "author": "Kim Luciani, USA TODAY NETWORK - Florida",
+            "summary": "Alligator Alcatraz, the migrant detention center in the Florida Everglades, is surrounded by swamps infested with massive Burmese pythons."
+        },
+        {
+            "title": "Lost Chapter of Automate the Boring Stuff: Audio, Video, and Webcams in Python",
+            "url": "https://inventwithpython.com/blog/lost-av-chapter.html",
+            "author": "Al Sweigart",
+            "summary": "Comments"
+        },
+        {
+            "title": "Exposing the Unseen: Mapping MCP Servers Across the Internet",
+            "url": "https://www.knostic.ai/blog/mapping-mcp-servers-study",
+            "author": "Knostic Team",
+            "summary": "Knostic mapped 1,862 internet-exposed MCP servers via Shodan. 100 % lacked auth, revealing immature and risky GenAI endpoints."
+        },
+        {
+            "title": "\u041a\u043e\u0440\u043e\u0442\u043a\u043e \u043e \u0442\u043e\u043c, \u043a\u0430\u043a \u0432\u043d\u0435\u0434\u0440\u0438\u0442\u044c \u043a\u043e\u0434-\u0440\u0435\u0432\u044c\u044e, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442 (\u0430 \u043d\u0435 \u0431\u044e\u0440\u043e\u043a\u0440\u0430\u0442\u0438\u044e)",
+            "url": "https://habr.com/ru/companies/otus/articles/923904/#post-content-body",
+            "author": "badcasedaily1 (OTUS)",
+            "summary": "\u041f\u0440\u0438\u0432\u0435\u0442, \u0425\u0430\u0431\u0440!\u0415\u0441\u043b\u0438 \u0443 \u0432\u0430\u0441 \u0432 \u043a\u043e\u043c\u0430\u043d\u0434\u0435 \u043a\u043e\u0434-\u0440\u0435\u0432\u044c\u044e \u2014 \u044d\u0442\u043e \u0443\u043d\u044b\u043b\u043e\u0435 \u043e\u0436\u0438\u0434\u0430\u043d\u0438\u0435 \u0438 \u043f\u0430\u0441\u0441\u0438\u0432\u043d\u043e-\u0430\u0433\u0440\u0435\u0441\u0441\u0438\u0432\u043d\u044b\u0435 \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438 \u0443\u0440\u043e\u0432\u043d\u044f \u00ab\u043d\u0435 \u043f\u043e \u043a\u0430\u043d\u043e\u043d\u0443\u00bb, \u0437\u043d\u0430\u0447\u0438\u0442, \u0447\u0442\u043e-\u0442\u043e \u043f\u043e\u0448\u043b\u043e \u043d\u0435 \u0442\u0430\u043a. \u0410 \u0435\u0441\u043b\u0438 \u0440\u0435\u0432\u044c\u044e \u043d\u0435 \u043f\u0440\u043e\u0441\u0442\u043e \u0442\u043e\u0440\u043c\u043e\u0437\u0438\u0442, \u043d\u043e \u0435\u0449\u0451 \u0438 \u0443\u0431\u0438\u0432\u0430\u0435\u0442 \u043c\u043e\u0442\u0438\u0432\u0430\u0446\u0438\u044e \u2014 \u0442\u043e \u0432\u044b \u043e\u0442\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0435\u0442\u0435 \u0442\u0435\u0445\u0434\u043e\u043b\u0433 \u043d\u0435 \u0442\u043e\u043b\u044c\u043a\u043e \u0432 \u043a\u043e\u0434\u0435,\u2026"
+        }
+    ]
+}
